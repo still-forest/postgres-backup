@@ -3,7 +3,7 @@
 # alpine3.24 specifically: it is the Alpine release carrying postgresql18-client.
 # The default python:3.14-alpine tag sits on an older Alpine that only has
 # postgresql17-client, which would produce dumps the server cannot vouch for.
-ARG PYTHON_IMAGE=python:3.14-alpine3.24@sha256:c6ead215bfd31f1e433d968853b7a769989117115b728874824e6c0a27cb96fc
+ARG PYTHON_IMAGE=python:3.15-alpine3.24@sha256:550c6ac9dec1fe3330ce2d0e5532f1455f3ef81b16a4b0c23f41e7ea19edf919
 
 FROM ${PYTHON_IMAGE} AS build
 
