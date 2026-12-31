@@ -7,7 +7,7 @@ ARG PYTHON_IMAGE=python:3.14-alpine3.24@sha256:c6ead215bfd31f1e433d968853b7a7699
 
 FROM ${PYTHON_IMAGE} AS build
 
-COPY --from=ghcr.io/astral-sh/uv:0.12.3@sha256:2d890623d310b57771ce840f0da5eed5fc6d657da05ffaa45d82797b53fa3abc /uv /usr/local/bin/uv
+COPY --from=ghcr.io/astral-sh/uv:0.14.0@sha256:63f073253f2826c7776cfd6072c08003422c4ada0ed87c7edc734ad2358f2c7f /uv /usr/local/bin/uv
 
 ENV UV_PYTHON_DOWNLOADS=never \
     UV_LINK_MODE=copy \
